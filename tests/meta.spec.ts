@@ -1,7 +1,7 @@
 import { compile } from "@mdx-js/mdx";
 import dedent from "dedent";
 
-import recmaMdxImportMedia from "../src";
+import recmaMdxImportMedia from "../src/index.js";
 
 describe("recma-mdx-import-media, path and meta", () => {
   const source = dedent`

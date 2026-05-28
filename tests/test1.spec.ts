@@ -1,7 +1,7 @@
 import { compile } from "@mdx-js/mdx";
 import dedent from "dedent";
 
-import recmaMdxImportMedia, { type ImportMediaOptions } from "../src";
+import recmaMdxImportMedia, { type ImportMediaOptions } from "../src/index.js";
 
 describe("recma-mdx-import-media, output is function-body", () => {
   // ******************************************
